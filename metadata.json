@@ -1,0 +1,6 @@
+{
+  "name": "ElevenVibes AI Studio",
+  "description": "Vibe-coded AI Text-to-Speech Studio with voice design, expressive vocal bursts, waveform visualizer, and dual-speaker screenplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
